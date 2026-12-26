@@ -1,0 +1,25 @@
+.flight {background:#071932;color:#eff6ff;line-height:1.6;overflow-wrap:anywhere}
+.flight nav,.intro,.cities,.details,.end,.flight article {width:min(90%,1100px);margin:auto}
+.flight nav {display:flex;gap:clamp(10px,3vw,32px);align-items:center;padding:18px 0;font-weight:650;font-size:clamp(13px,2vw,16px);flex-wrap:wrap}
+.flight nav a:first-child {margin-right:auto;color:#ffda59}
+.flight a:hover,.flight article a,.end a,.details a {color:#ffda59;text-decoration:underline}
+.hero {background:linear-gradient(90deg,#031327bb,transparent 60%),linear-gradient(0deg,#071932,transparent 28%),url('/airport-chaos/airport-chaos-launch-poster.jpg') center/cover;min-height:clamp(390px,46vw,690px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding-left:max(6%,(100% - 1050px)/2)}
+.hero img {width:clamp(210px,28vw,405px);height:auto}
+.hero p {background:#ffda59;color:#071932;border-radius:6px;padding:8px 16px;font-weight:800;margin:10px 0 20px 2vw}
+.intro,.cities {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:40px 0}
+.flight h2,.flight article h1 {font-size:clamp(24px,3vw,36px);letter-spacing:-.035em;line-height:1.12;font-weight:750}
+.intro h2,.flight article h1 {font-size:clamp(36px,5vw,66px)}
+.flight p:not(.hero p) {color:#ccdaea;margin:16px 0;font-size:clamp(16px,1.5vw,19px)}
+.cities {align-items:start}
+.cities img {width:100%;border-radius:24px;margin-bottom:24px}
+.details,.end {padding:36px 0;border-top:1px solid #314561}
+.flight article {max-width:760px;padding:48px 0 72px}
+.flight article h2 {font-size:26px;margin:36px 0 12px;scroll-margin:110px}
+.flight strong {color:white}
+@media(max-width:680px){
+  .intro,.cities {grid-template-columns:1fr;gap:24px;padding:20px 0}
+  .hero {background-position:42% center;min-height:330px;padding-left:5%}
+  .hero img {width:45vw}
+  .hero p {font-size:14px;margin-left:0}
+  .intro img {width:75%;margin:auto}
+}
