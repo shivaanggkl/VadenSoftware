@@ -12,6 +12,11 @@ const navItems = [
   ["Privacy", "/privacy"],
 ] as const;
 
+function currentPage(path: string, href: string) {
+  if (path === href) return "page";
+  if (href === "/products" && /^\/(airport-chaos|retake-party)(\/|$)/.test(path)) return "location";
+}
+
 export function Header() {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -42,13 +47,13 @@ export function Header() {
 
         <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
           {navItems.map(([label, href]) => {
-            const active = pathname === href;
+            const active = currentPage(pathname, href);
 
             return (
               <Link
                 key={href}
                 href={href}
-                aria-current={active ? "page" : undefined}
+                aria-current={active}
                 className={`rounded-full px-4 py-2 text-sm font-medium transition ${
                   active
                     ? "bg-white/10 text-white"
@@ -59,12 +64,6 @@ export function Header() {
               </Link>
             );
           })}
-          <Link
-            href="/products"
-            className="ml-3 inline-flex min-h-10 items-center gap-2 rounded-full border border-white/18 bg-white px-5 py-2 text-sm font-bold text-night transition hover:-translate-y-0.5 hover:bg-mist"
-          >
-            RETAKE Party <span aria-hidden="true">↗</span>
-          </Link>
         </nav>
 
         <button
@@ -97,13 +96,13 @@ export function Header() {
         >
           <div className="mx-auto grid max-w-lg gap-1">
             {navItems.map(([label, href]) => {
-              const active = pathname === href;
+              const active = currentPage(pathname, href);
 
               return (
                 <Link
                   key={href}
                   href={href}
-                  aria-current={active ? "page" : undefined}
+                  aria-current={active}
                   onClick={() => setMenuOpen(false)}
                   className={`flex items-center justify-between rounded-xl px-4 py-3.5 text-base font-semibold transition ${
                     active
@@ -115,13 +114,6 @@ export function Header() {
                 </Link>
               );
             })}
-            <Link
-              href="/products"
-              onClick={() => setMenuOpen(false)}
-              className="mt-2 flex min-h-12 items-center justify-between rounded-xl border border-white/12 bg-white/6 px-4 text-sm font-bold text-white hover:bg-white/10"
-            >
-              RETAKE Party <span aria-hidden="true">↗</span>
-            </Link>
           </div>
         </nav>
       ) : null}

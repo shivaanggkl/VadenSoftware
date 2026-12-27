@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { RetakeFlow, RetakeTeaser } from "@/components/retake-visual";
+import { ProductGrid } from "@/components/product-grid";
 import { ButtonLink, Eyebrow } from "@/components/ui";
 
 export const metadata: Metadata = {
@@ -19,62 +19,14 @@ const productPrinciples = [
 export default function Home() {
   return (
     <>
-      <section className="hero-night home-hero relative overflow-hidden text-white">
-        <div className="site-container home-hero-shell">
-          <div className="relative z-10">
-            <Eyebrow inverse>Independent software studio · Texas</Eyebrow>
-            <h1 className="home-hero-title">
-              We build software
-              <span className="hero-word block">people want to use.</span>
-            </h1>
-            <p className="home-hero-copy">
-              Vaden is an independent software studio creating focused digital products—from playful consumer experiences to useful software tools.
-            </p>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <ButtonLink href="/products">Explore products</ButtonLink>
-              <ButtonLink href="/about" secondary>About Vaden</ButtonLink>
-            </div>
-          </div>
-
-          <div className="home-hero-product relative z-10">
-            <RetakeTeaser />
-            <Link href="/products" className="home-hero-product-link">
-              <span>
-                <strong>RETAKE Party</strong>
-                <small>Featured product</small>
-              </span>
-              <span aria-hidden="true">↗</span>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="featured-product-section">
-        <div className="site-container">
-          <div className="featured-product-intro">
-            <div className="featured-product-meta">
-              <span>Product 01</span>
-              <span>Coming to iPhone</span>
-            </div>
-            <div>
-              <h2>RETAKE Party</h2>
-              <p>See it. Remember it. Retake it.</p>
-            </div>
-            <p className="featured-product-summary">
-              A photo-based party game where each new photo is recreated from memory—then the whole chain is revealed.
-            </p>
-          </div>
-
-          <RetakeFlow />
-
-          <div className="featured-product-footer">
-            <p>
-              <strong>3–8 players.</strong> One iPhone. Five seconds to remember. No account required.
-            </p>
-            <Link href="/products">
-              Explore RETAKE Party <span aria-hidden="true">↗</span>
-            </Link>
-          </div>
+      <section className="hero-night relative overflow-hidden text-white">
+        <div className="site-container relative py-14 sm:py-20">
+          <Eyebrow inverse>Independent software studio · Texas</Eyebrow>
+          <h1 className="home-hero-title">
+            We build software
+            <span className="hero-word block">people want to use.</span>
+          </h1>
+          <ProductGrid />
         </div>
       </section>
 
@@ -125,7 +77,7 @@ export default function Home() {
             <h2>See what we’re building.</h2>
           </div>
           <div>
-            <p>RETAKE Party is coming to iPhone.</p>
+            <p>Discover Airport Chaos and RETAKE Party.</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <ButtonLink href="/products">Explore products</ButtonLink>
               <a href="mailto:support@vadensoftware.com" className="home-final-email">Email Vaden ↗</a>

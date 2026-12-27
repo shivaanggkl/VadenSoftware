@@ -2,6 +2,8 @@ import Link from "next/link";
 
 const footerLinks = [
   ["Products", "/products"],
+  ["Airport Chaos", "/airport-chaos"],
+  ["RETAKE Party", "/retake-party"],
   ["About", "/about"],
   ["Support", "/support"],
   ["Contact", "/contact"],
@@ -12,7 +14,7 @@ export function Footer() {
   return (
     <footer className="bg-night text-white">
       <div className="site-container py-10 sm:py-14">
-        <div className="grid gap-8 border-b border-white/10 pb-9 sm:pb-11 lg:grid-cols-[1fr_auto] lg:items-end">
+        <div className="grid gap-8 border-b border-white/10 pb-9 sm:pb-11 lg:grid-cols-[1fr_1.4fr] lg:items-end">
           <div>
             <Link href="/" className="inline-block text-[clamp(2.8rem,7vw,6rem)] font-semibold leading-none tracking-[-0.075em]">
               Vaden<span className="text-electric">.</span>

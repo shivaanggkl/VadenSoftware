@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Eyebrow } from "@/components/ui";
 
 export const metadata: Metadata = {
@@ -26,6 +27,9 @@ export default function PrivacyPage() {
           <div>
             <p>Privacy information for vadensoftware.com and RETAKE Party.</p>
             <span>Last updated: August 2026</span>
+            <Link className="mt-5 inline-block font-semibold underline" href="/airport-chaos/privacy">
+              Airport Chaos Privacy Notice →
+            </Link>
           </div>
         </div>
       </section>
