@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 
 export function pageInfo(path: string, title: string, description: string): Metadata {
   const url = "/airport-chaos" + path;
-  const images = ["/airport-chaos/airport-chaos-launch-poster.jpg"];
+  const images = [{
+    url: "/airport-chaos/airport-chaos-share-v6.jpg",
+    width: 1200, height: 630,
+    alt: "Airport Chaos – the Stealth Gray Firehawk flying above Brick Shore",
+  }];
   return {
     title: { absolute: title }, description, alternates: { canonical: url },
     openGraph: { title, description, url, images },

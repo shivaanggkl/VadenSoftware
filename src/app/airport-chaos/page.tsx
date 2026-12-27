@@ -16,7 +16,7 @@ export default function AirportChaos() {
         <h2>Pick your plane.<br />Find your flight.</h2>
         <p>Take the controls of a trainer, private jet, cargo plane or Firehawk fighter. Cruise above the skyline in Solo Free Fly, then race the clock or face another pilot in Sky Duel. Both pilots put game Credits on the line. The winner takes the pot.</p>
       </div>
-      <Image unoptimized src="/airport-chaos/fighter.avif" width={720} height={360} alt="Red and black Firehawk fighter" />
+      <Image unoptimized src="/airport-chaos/firehawk-stealth-gray-v6.avif" width={720} height={360} alt="Firehawk fighter in its default Stealth Gray finish" />
     </section>
     <section aria-label="Cities" className={s.cities}>
       <div>

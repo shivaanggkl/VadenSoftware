@@ -3,7 +3,7 @@
 .flight nav {display:flex;gap:clamp(10px,3vw,32px);align-items:center;padding:18px 0;font-weight:650;font-size:clamp(13px,2vw,16px);flex-wrap:wrap}
 .flight nav a:first-child {margin-right:auto;color:#ffda59}
 .flight a:hover,.flight article a,.end a,.details a {color:#ffda59;text-decoration:underline}
-.hero {background:linear-gradient(90deg,#031327bb,transparent 60%),linear-gradient(0deg,#071932,transparent 28%),url('/airport-chaos/airport-chaos-launch-poster.jpg') center/cover;min-height:clamp(390px,46vw,690px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding-left:max(6%,(100% - 1050px)/2)}
+.hero {--flight-image:url('/airport-chaos/firehawk-brick-shore-v6.avif');background:linear-gradient(90deg,#031327bb,transparent 60%),linear-gradient(0deg,#071932,transparent 28%),var(--flight-image) 48% 68%/cover;min-height:clamp(390px,46vw,690px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding-left:max(6%,(100% - 1050px)/2)}
 .hero img {width:clamp(210px,28vw,405px);height:auto}
 .hero p {background:#ffda59;color:#071932;border-radius:6px;padding:8px 16px;font-weight:800;margin:10px 0 20px 2vw}
 .intro,.cities {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:40px 0}
@@ -18,7 +18,7 @@
 .flight strong {color:white}
 @media(max-width:680px){
   .intro,.cities {grid-template-columns:1fr;gap:24px;padding:20px 0}
-  .hero {background-position:42% center;min-height:330px;padding-left:5%}
+  .hero {--flight-image:url('/airport-chaos/firehawk-brick-shore-mobile-v6.avif');background-position:center 54%;min-height:330px;padding-left:5%}
   .hero img {width:45vw}
   .hero p {font-size:14px;margin-left:0}
   .intro img {width:75%;margin:auto}
